@@ -1,0 +1,10 @@
+{
+  "name": "nvp-rup",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Электронная рабочая учебная программа «Начальная военная подготовка» (статический сайт для GitHub Pages)",
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "test": "node tests/data.test.mjs && node tests/smoke.mjs"
+  }
+}

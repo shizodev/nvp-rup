@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>НВП — электронная РУП</title>
+<meta name="description" content="Электронная рабочая учебная программа по модулю «Начальная военная подготовка»: тематический план, конспекты, тесты, тренажёры, журнал и КТП.">
+<meta name="theme-color" content="#3d5a3c">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#view">К содержимому</a>
+<header class="top">
+  <button class="burger" aria-label="Меню" onclick="document.body.classList.toggle('nav-open')">☰</button>
+  <a class="brand" href="#/"><img src="icons/icon.svg" alt="" width="30" height="30"><span><b>НВП</b> · электронная РУП</span></a>
+  <form class="search" onsubmit="event.preventDefault();NVP.go('#/search?q='+encodeURIComponent(this.q.value))">
+    <input name="q" type="search" placeholder="Поиск по курсу…" aria-label="Поиск">
+  </form>
+  <div class="top-r">
+    <select id="role" aria-label="Роль" title="Роль">
+      <option value="student">Студент</option>
+      <option value="teacher">Преподаватель</option>
+    </select>
+    <button id="themeBtn" class="icon-btn" title="Тема" aria-label="Сменить тему">◐</button>
+  </div>
+</header>
+<div class="layout">
+  <nav class="nav" aria-label="Разделы">
+    <div class="nav-h">Программа</div>
+    <a href="#/">🏠 Главная</a>
+    <a href="#/rup" data-prefix="/rup">📄 Документ РУП</a>
+    <a href="#/topics" data-prefix="/topic">📚 Темы и конспекты</a>
+    <a href="#/srsp">📝 СРСП и СРС</a>
+    <div class="nav-h">Обучение</div>
+    <a href="#/trainers" data-prefix="/trainer">🎯 Тренажёры</a>
+    <a href="#/tests" data-prefix="/test">✅ Тесты</a>
+    <a href="#/exam">🏁 Итоговый экзамен</a>
+    <a href="#/cards">🃏 Карточки</a>
+    <a href="#/norms">⏱ Нормативы</a>
+    <a href="#/progress">📈 Мой прогресс</a>
+    <div class="nav-h t-only">Преподаватель</div>
+    <a class="t-only" href="#/journal">📒 Журнал</a>
+    <a class="t-only" href="#/ktp">🗓 КТП</a>
+    <a class="t-only" href="#/analytics">📊 Аналитика</a>
+    <a class="t-only" href="#/plan" data-prefix="/plan">🧾 План занятия</a>
+    <div class="nav-h">Сервис</div>
+    <a href="#/settings">⚙️ Настройки</a>
+    <a href="#/about">ℹ️ О программе</a>
+  </nav>
+  <main id="view" tabindex="-1"></main>
+</div>
+<div class="nav-shade" onclick="document.body.classList.remove('nav-open')"></div>
+
+<script src="js/data/program.js"></script>
+<script src="js/data/lessons.js"></script>
+<script src="js/data/tests.js"></script>
+<script src="js/data/extra.js"></script>
+<script src="js/core.js"></script>
+<script src="js/views/main.js"></script>
+<script src="js/views/tests.js"></script>
+<script src="js/views/teacher.js"></script>
+<script src="js/trainers/ak.js"></script>
+<script src="js/trainers/math.js"></script>
+<script src="js/trainers/compass.js"></script>
+<script src="js/trainers/range.js"></script>
+<script src="js/trainers/signs.js"></script>
+<script src="js/trainers/scenarios.js"></script>
+<script src="js/trainers/robot.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
